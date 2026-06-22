@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="empresa.css">
+ 
+ <!-- HEADER -->
+ <header id="inicio">
+    <div class="logo" onclick="window.scrollTo(0,0)">
+        <i class="fa-solid fa-wave-square"></i> Instituto Galeno
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#produto">Produto <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a></li>
+            <li><a href="#como-funciona">Como funciona <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a></li>
+            <li><a href="#componentes">Componentes <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a></li>
+            <li><a href="#precos">Preços</a></li>
+        </ul>
+    </nav>
+    <div class="header-actions">
+        <button class="btn-outline" onclick="document.getElementById('precos').scrollIntoView();"><i class="fa-regular fa-comment-dots"></i> Fale com um Especialista</button>
+        <span style="font-size: 14px;">PT</span>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container">
+        <h1>Movimento inteligente para<br>uma recuperação mais rápida.</h1>
+        <p>O ReHab Motion é um sistema de acessórios inteligentes para fisioterapia que monitora os movimentos do paciente durante os exercícios de recuperação, aumentando a eficiência do tratamento.</p>
+        <a href="#precos" class="btn-primary">Comece a recuperação</a>
+        <div class="hero-subtitle">Agende uma demonstração gratuita</div>
+        <div style="margin-top: 20px; font-size: 14px; color: #10b981;">
+            Excelente <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <strong>Recomendado por Fisioterapeutas</strong>
+        </div>
+    </div>
+</section>
+
+<!-- MOCKUP SECTION (Produto) -->
+<div class="container" id="produto">
+    <div class="mockup-container">
+        <div class="mockup-header">
+            <span class="mockup-pill active">Sistema</span>
+            <span class="mockup-pill">App</span>
+            <span class="mockup-pill">Relatórios</span>
+            <span class="mockup-pill">Clínicas</span>
+        </div>
+        
+        <div class="mockup-content">
+            <div class="mockup-text">
+                <p>Com integração de hardware nativa, você monitora lesões, analisa a amplitude de movimento e corrige posturas... tudo sincronizado com o App Instituto Galeno.</p>
+                <h2>Reabilitação Conectada</h2>
+                <!-- Link direcionando para a seção de componentes -->
+                <a href="#componentes" class="mockup-btn">Veja os componentes</a>
+            </div>
+            <div class="mockup-image">
+                <div class="mockup-image-inner">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                        <span style="font-weight: bold;">Dashboard do Paciente</span>
+                        <span>Evolução: 72%</span>
+                    </div>
+                    <div style="background: rgba(0,0,0,0.2); padding: 15px; border-radius: 8px; margin-bottom: 10px;">
+                        <i class="fa-solid fa-check text-success" style="color: #10b981;"></i> Exercício Concluído (15 rep)
+                    </div>
+                    <div style="background: rgba(0,0,0,0.2); padding: 15px; border-radius: 8px; margin-bottom: 10px;">
+                        <i class="fa-solid fa-triangle-exclamation" style="color: #f59e0b;"></i> Correção de Postura do Joelho
+                    </div>
+                    <div style="background: rgba(0,0,0,0.2); padding: 15px; border-radius: 8px;">
+                        <i class="fa-solid fa-check text-success" style="color: #10b981;"></i> Dados enviados ao Fisioterapeuta
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- WHITE SECTION - FEATURES & COMPONENTS (Como funciona / Componentes) -->
+<section class="white-section" id="como-funciona">
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-item">
+                <i class="fa-solid fa-person-walking"></i>
+                <h3>Faça os exercícios corretamente</h3>
+                <p>Muitos pacientes fazem exercícios errados em casa. O sistema monitoriza os movimentos e ajuda a corrigir a execução em tempo real.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Acompanhe sua evolução</h3>
+                <p>Não consegue saber se está evoluindo? Acompanhe o seu progresso geral através de gráficos detalhados no aplicativo.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-user-doctor"></i>
+                <h3>Acompanhamento constante</h3>
+                <p>O aplicativo fornece relatórios completos para o seu fisioterapeuta, permitindo um acompanhamento remoto eficiente.</p>
+            </div>
+        </div>
+
+        <div id="componentes" style="padding-top: 40px;">
+            <h2>Conheça os componentes. Acompanhe seu corpo.</h2>
+            <p>Escolha o acessório ideal para a sua lesão e sincronize com a Central de Controle.</p>
+
+            <div class="templates-grid">
+                <div class="template-card">
+                    <div class="template-image" style="padding: 0; overflow: hidden; background-color: #f4f4f5;">
+                        <img src="joelheiraa.jpg" alt="Joelheira Inteligente" style="width: 100%; height: 100%; object-fit: contain;">
+                    </div>
+                    <div class="template-info">
+                        <h4>Joelheira Inteligente</h4>
+                        <p>Para lesões no joelho, artrose e pós-cirúrgico. Mede a flexão, analisa a amplitude e vibra quando o exercício está incorreto.</p>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-image" style="padding: 0; overflow: hidden; background-color: #f4f4f5;">
+                        <img src="luva.jpg" alt="Luva Inteligente" style="width: 100%; height: 100%; object-fit: contain;">
+                    </div>
+                    <div class="template-info">
+                        <h4>Luva Inteligente</h4>
+                        <p>Para AVC, tendinite e síndrome do túnel do carpo. Monitora movimentos dos dedos, mede força de aperto e corrige movimentos.</p>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-image" style="padding: 0; overflow: hidden; background-color: #f4f4f5;">
+                        <img src="caneleira.jpg" alt="Tornozeleira Inteligente" style="width: 100%; height: 100%; object-fit: contain;">
+                    </div>
+                    <div class="template-info">
+                        <h4>Tornozeleira Inteligente</h4>
+                        <p>Para entorses e reabilitação pós-fratura. Analisa equilíbrio, mede movimentação e auxilia no treinamento da marcha.</p>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-image" style="padding: 0; overflow: hidden; background-color: #f4f4f5;">
+                        <img src="coto.jpg" alt="Cotoveleira Inteligente" style="width: 100%; height: 100%; object-fit: contain;">
+                    </div>
+                    <div class="template-info">
+                        <h4>Cotoveleira Inteligente</h4>
+                        <p>Para tendinite, bursite e lesões musculares. Monitora flexão e extensão, e corrige a postura do braço.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SEÇÃO: DETALHES DO APLICATIVO -->
+<section class="app-section">
+    <div class="container">
+        <div class="app-container">
+            
+            <div class="phone-mockup">
+                <div class="app-ui">
+                    <div class="app-ui-header">
+                        <div class="app-ui-user">
+                            <div class="app-ui-avatar">CM</div>
+                            <div>
+                                <div style="font-size: 12px; color: var(--text-muted);">Olá, Carlos!</div>
+                                <div style="font-size: 14px; font-weight: bold;">Seu progresso geral</div>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-bell"></i>
+                    </div>
+                    
+                    <div class="app-ui-card" style="text-align: center; padding: 30px 20px;">
+                        <div class="app-ui-progress-circle">72%</div>
+                        <div style="font-size: 14px; color: #10b981; font-weight: bold;">Continue assim!</div>
+                    </div>
+
+                    <div style="font-weight: bold; margin-top: 10px;">Exercício Atual</div>
+                    <div class="app-ui-card">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <div style="font-size: 14px; font-weight: bold;">Flexão de Joelho</div>
+                                <div style="font-size: 12px; color: var(--text-muted);">3 séries de 15 repetições</div>
+                            </div>
+                            <div style="background: rgba(139, 92, 246, 0.2); color: #8b5cf6; padding: 8px 12px; border-radius: 8px; font-weight: bold;">12/15</div>
+                        </div>
+                    </div>
+
+                    <div class="app-ui-alert">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <div>
+                            <strong style="display: block;">Movimento incorreto</strong>
+                            Ajuste a posição do joelho.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="app-content">
+                <h2>O cérebro digital da sua reabilitação.</h2>
+                <p>O aplicativo ReHab Motion conecta-se em tempo real a todos os seus equipamentos, transformando dados brutos em orientações claras, visuais e fáceis de entender.</p>
+                
+                <div class="app-feature">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <div class="app-feature-text">
+                        <h4>Gráficos de Evolução (Dashboard)</h4>
+                        <p>Acompanhe a sua evolução diária. O aplicativo processa os dados dos sensores e gera gráficos que mostram o ganho real de força e a melhoria na amplitude dos seus movimentos.</p>
+                    </div>
+                </div>
+
+                <div class="app-feature">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <div class="app-feature-text">
+                        <h4>Alertas em Tempo Real</h4>
+                        <p>O ecrã do telemóvel sinaliza imediatamente e de forma visual quando o limite de segurança de um exercício é ultrapassado, trabalhando em conjunto com a vibração da joelheira ou cotoveleira.</p>
+                    </div>
+                </div>
+
+                <div class="app-feature">
+                    <i class="fa-solid fa-trophy"></i>
+                    <div class="app-feature-text">
+                        <h4>Metas e Gamificação</h4>
+                        <p>Mantenha-se motivado! Cumpra as suas metas diárias, ganhe pontos no sistema e receba recompensas ao concluir com sucesso as suas rotinas semanais.</p>
+                    </div>
+                </div>
+
+                <div class="app-feature">
+                    <i class="fa-solid fa-file-medical"></i>
+                    <div class="app-feature-text">
+                        <h4>Relatórios para Fisioterapeutas</h4>
+                        <p>Todo o seu histórico e agenda de sessões são exportados automaticamente em relatórios detalhados, permitindo que o seu médico ou fisioterapeuta faça ajustes remotos no tratamento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DARK FEATURES SECTION -->
+<section class="dark-features">
+    <div class="container">
+        <div class="df-card-full">
+            <div class="df-visual">
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #181920; padding: 20px; border-radius: 8px; width: 80%; display: flex; align-items: center; justify-content: space-between;">
+                    <span>Conectando Central...</span>
+                    <i class="fa-brands fa-bluetooth" style="color: #3b82f6;"></i>
+                </div>
+            </div>
+            <div class="df-content">
+                <h2>Recuperação real a partir de dados simples</h2>
+                <p style="margin-bottom: 24px; margin-top: 16px;">O sistema utiliza Inteligência Artificial e sensores de movimento avançados (conectados via Bluetooth) para transformar movimentos em dados e gráficos visuais no aplicativo móvel.</p>
+                <!-- Link direcionando para a seção do aplicativo -->
+                <a href="#como-funciona" class="mockup-btn">Veja a tecnologia</a>
+            </div>
+        </div>
+
+        <div class="df-small-grid">
+            <div>
+                <i class="fa-solid fa-check-circle df-icon"></i>
+                <h3>Tudo para o seu acompanhamento</h3>
+                <p>Gráficos de evolução, metas diárias e agenda de sessões em um só lugar. Sem configurações complicadas.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-database df-icon"></i>
+                <h3>Dados integrados em nuvem</h3>
+                <p>O progresso do paciente é salvo de forma segura em um banco de dados na nuvem, acessível por profissionais autorizados.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-gamepad df-icon"></i>
+                <h3>Motivação gamificada</h3>
+                <p>Desanimou com o tratamento? O app possui um sistema de pontos e recompensas para manter o foco na recuperação.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-hospital df-icon"></i>
+                <h3>Para profissionais e pacientes</h3>
+                <p>Voltado para idosos, atletas e pacientes neurológicos, bem como fisioterapeutas, clínicas e hospitais.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="pricing" id="precos">
+    <div class="container">
+        <h2>Desbloqueie a experiência completa ReHab Motion</h2>
+        <p><i class="fa-solid fa-shield-halved"></i></p>
+
+        <div class="pricing-grid">
+            <div class="price-card">
+                <div class="plan-name">App Básico</div>
+                <div class="plan-desc">Perfeito para conhecer a interface do aplicativo.</div>
+                <div class="plan-price">Grátis</div>
+                <a href="#" class="btn-price btn-outline-price" onclick="alert('Download da App iniciado!'); return false;">Baixar App</a>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check"></i> Agenda de sessões</li>
+                    <li><i class="fa-solid fa-check"></i> Alertas de exercícios</li>
+                    <li><i class="fa-solid fa-check"></i> Histórico básico</li>
+                </ul>
+            </div>
+
+            <div class="price-card">
+                <div class="plan-name">Kit Básico</div>
+                <div class="plan-desc">Ideal para iniciar o monitoramento de uma lesão específica.</div>
+                <div class="plan-price">R$ 499<span>/kit</span></div>
+                <a href="#" class="btn-price btn-outline-price" onclick="alert('Adicionado ao carrinho: Kit Básico'); return false;">Escolher Kit</a>
+                <div style="font-size: 12px; margin-bottom: 16px; color: var(--text-muted);">Inclui:</div>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check"></i> 1 Acessório (Ex: Joelheira)</li>
+                    <li><i class="fa-solid fa-check"></i> 1 Central de Controle</li>
+                    <li><i class="fa-solid fa-check"></i> Aplicativo gratuito</li>
+                    <li><i class="fa-solid fa-check"></i> Sensores de movimento</li>
+                </ul>
+            </div>
+
+            <div class="price-card popular">
+                <div class="popular-badge">MAIS PROCURADO</div>
+                <div class="plan-name">Kit Completo</div>
+                <div class="plan-desc">Para recuperação global ou uso preventivo em atletas.</div>
+                <div class="plan-price">R$ 1.499<span>/kit</span></div>
+                <a href="#" class="btn-price btn-solid-price" onclick="alert('Adicionado ao carrinho: Kit Completo Premium'); return false;">Comprar Kit</a>
+                <div style="font-size: 12px; margin-bottom: 16px; color: var(--text-muted);">Tudo no Básico, e mais:</div>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check"></i> Joelheira Inteligente</li>
+                    <li><i class="fa-solid fa-check"></i> Luva Inteligente</li>
+                    <li><i class="fa-solid fa-check"></i> Tornozeleira Inteligente</li>
+                    <li><i class="fa-solid fa-check"></i> Cotoveleira Inteligente</li>
+                    <li><i class="fa-solid fa-check"></i> Aplicativo Premium (IA)</li>
+                </ul>
+            </div>
+
+            <div class="price-card">
+                <div class="plan-name">Plano Clínicas</div>
+                <div class="plan-desc">Recursos máximos para profissionais e centros esportivos.</div>
+                <div class="plan-price">Sob Consulta</div>
+                <a href="#" class="btn-price btn-outline-price" onclick="alert('Um consultor entrará em contato em breve.'); return false;">Falar com Vendas</a>
+                <div style="font-size: 12px; margin-bottom: 16px; color: var(--text-muted);">Tudo no Completo, e mais:</div>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check"></i> Vários kits de equipamentos</li>
+                    <li><i class="fa-solid fa-check"></i> Painel para fisioterapeutas</li>
+                    <li><i class="fa-solid fa-check"></i> Relatórios de múltiplos pacientes</li>
+                    <li><i class="fa-solid fa-check"></i> Acompanhamento remoto</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials">
+    <div class="container">
+        <h2>Amado pelos pacientes,<br>recomendado por especialistas</h2>
+        
+        <div class="test-grid">
+            <div class="test-card">
+                <div class="test-header">
+                    <div class="avatar"></div>
+                    <div>
+                        <strong>Carlos M.</strong><br>
+                        <span style="font-size: 12px; color: var(--text-muted);">Paciente Pós-Cirúrgico</span>
+                    </div>
+                </div>
+                <p>"A Joelheira inteligente mudou minha recuperação. O alerta de vibração me impede de forçar o joelho além do limite recomendado. Me sinto muito mais seguro fazendo os exercícios em casa."</p>
+            </div>
+            
+            <div class="test-card">
+                <div class="test-header">
+                    <div class="avatar"></div>
+                    <div>
+                        <strong>Dra. Ana Silva</strong><br>
+                        <span style="font-size: 12px; color: var(--text-muted);">Fisioterapeuta Especialista</span>
+                    </div>
+                </div>
+                <p>"O ReHab Motion fornece dados que eu não conseguiria medir apenas visualmente. O acompanhamento da amplitude através do app otimizou o tempo das sessões na clínica."</p>
+            </div>
+            
+            <div class="test-card">
+                <div class="test-header">
+                    <div class="avatar"></div>
+                    <div>
+                        <strong>Roberto A.</strong><br>
+                        <span style="font-size: 12px; color: var(--text-muted);">Atleta Amador</span>
+                    </div>
+                </div>
+                <p>"O sistema de pontos me motiva a não pular os treinos de reabilitação da minha entorse. É impressionante como o sensor do tornozelo é preciso."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BOTTOM -->
+<div class="container">
+    <div class="cta-bottom">
+        <h2>Vamos transformar sua recuperação em realidade?</h2>
+        <!-- Link direcionando para a seção de preços -->
+        <a href="#precos" class="btn-primary">Conhecer o Sistema</a>
+        <div style="margin-top: 16px; font-size: 12px; color: #a1a1aa;">Garantia de qualidade tecnológica.</div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>PRODUTO</h4>
+                <ul>
+                    <li><a href="#precos">Preços</a></li>
+                    <li><a href="#componentes">Componentes</a></li>
+                    <li><a href="#como-funciona">Tecnologia IA</a></li>
+                    <li><a href="#">App Móvel</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>RECURSOS</h4>
+                <ul>
+                    <li><a href="#">Comunidade</a></li>
+                    <li><a href="#">FAQ (Dúvidas)</a></li>
+                    <li><a href="#">Tutoriais de Exercícios</a></li>
+                    <li><a href="#">Base de conhecimento</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>PARCERIA</h4>
+                <ul>
+                    <li><a href="#">Para Clínicas</a></li>
+                    <li><a href="#">Para Hospitais</a></li>
+                    <li><a href="#">Programa de Afiliados</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>SOLUÇÕES</h4>
+                <ul>
+                    <li><a href="#">Lesões de Joelho</a></li>
+                    <li><a href="#">Reabilitação de Mãos</a></li>
+                    <li><a href="#">Recuperação Esportiva</a></li>
+                    <li><a href="#">Acompanhamento Remoto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>EMPRESA</h4>
+                <ul>
+                    <li><a href="#">Sobre a ReHab Motion</a></li>
+                    <li><a href="#">Nossa Missão e Visão</a></li>
+                    <li><a href="#">Carreiras</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div style="display: flex; align-items: center; gap: 8px; cursor: pointer;" onclick="window.scrollTo(0,0)">
+                <i class="fa-solid fa-wave-square"></i> <strong>ReHab | Motion</strong>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                © 2026 Instituto Galeno – Movimento inteligente para uma recuperação mais rápida.<br>
+            </div>
+        </div>
+        <div style="margin-top: 20px; text-align: center; font-size: 12px; color: var(--text-muted); border-top: 1px solid var(--border-color); padding-top: 20px;">
+            Política de Privacidade | Termos de Serviço
+        </footer>
+        </div>
+    </div>
